@@ -1,0 +1,58 @@
+﻿Consumo total: 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Consumo total: 110 W
+Painel: consumo total = 120 W
+Consumo total: 120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+Se atenta viu! o consumo ultrapassou o limite de 1000 W (1200 W)
+Consumo total: 1200 W
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Consumo total: 120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+Se atenta viu! o consumo ultrapassou o limite de 1000 W (1200 W)
+Consumo total: 1200 W
+Consumo total: 1200 W
+Consumo total: 1200 W
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Consumo total: 120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 100 W
+Painel: consumo total = 0 W
+Consumo total: 0 W
+Aviso: não há nada para desfazer.
+Consumo total: 0 W
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da cozinha: desligado
+Lâmpada da sala: desligado
+TV da sala: desligado

@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/CasaInteligente/CasaInteligente.iml" filepath="$PROJECT_DIR$/CasaInteligente/CasaInteligente.iml" />
       <module fileurl="file://$PROJECT_DIR$/Padroes.iml" filepath="$PROJECT_DIR$/Padroes.iml" />
     </modules>
   </component>
